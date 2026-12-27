@@ -3,66 +3,38 @@
    Signature : l'audiogramme (rouge = oreille droite, bleu = oreille gauche)
    ================================================================= */
 
-/* Polices hébergées localement (aucun appel à un serveur tiers) */
+/* Police hébergée localement (aucun appel à un serveur tiers) : Atkinson Hyperlegible Next, conçue par le Braille Institute pour la lisibilité */
 @font-face{
-  font-family:'Figtree';
-  font-style:normal;
-  font-weight:400 700;
-  font-display:swap;
-  src:url('assets/fonts/figtree-latin-ext.woff2') format('woff2');
-  unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face{
-  font-family:'Figtree';
-  font-style:normal;
-  font-weight:400 700;
-  font-display:swap;
-  src:url('assets/fonts/figtree-latin.woff2') format('woff2');
-  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face{
-  font-family:'Fraunces';
-  font-style:normal;
-  font-weight:400 700;
-  font-display:swap;
-  src:url('assets/fonts/fraunces-latin-ext.woff2') format('woff2');
-  unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face{
-  font-family:'Fraunces';
-  font-style:normal;
-  font-weight:400 700;
-  font-display:swap;
-  src:url('assets/fonts/fraunces-latin.woff2') format('woff2');
-  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face{
-  font-family:'Bricolage Grotesque';
-  font-style:normal;
-  font-weight:400 700;
-  font-display:swap;
-  src:url('assets/fonts/bricolage-grotesque-normal-0.woff2') format('woff2');
-}
-@font-face{
-  font-family:'Inter';
-  font-style:normal;
-  font-weight:400 600;
-  font-display:swap;
-  src:url('assets/fonts/inter-normal-1.woff2') format('woff2');
-}
-@font-face{
-  font-family:'Newsreader';
+  font-family:'Atkinson Hyperlegible Next';
   font-style:italic;
-  font-weight:400;
+  font-weight:200 800;
   font-display:swap;
-  src:url('assets/fonts/newsreader-italic-2.woff2') format('woff2');
+  src:url('assets/fonts/atkinson-next-italic-latin-ext.woff2') format('woff2');
+  unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face{
-  font-family:'Newsreader';
-  font-style:normal;
-  font-weight:400 500;
+  font-family:'Atkinson Hyperlegible Next';
+  font-style:italic;
+  font-weight:200 800;
   font-display:swap;
-  src:url('assets/fonts/newsreader-normal-3.woff2') format('woff2');
+  src:url('assets/fonts/atkinson-next-italic-latin.woff2') format('woff2');
+  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face{
+  font-family:'Atkinson Hyperlegible Next';
+  font-style:normal;
+  font-weight:200 800;
+  font-display:swap;
+  src:url('assets/fonts/atkinson-next-normal-latin-ext.woff2') format('woff2');
+  unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face{
+  font-family:'Atkinson Hyperlegible Next';
+  font-style:normal;
+  font-weight:200 800;
+  font-display:swap;
+  src:url('assets/fonts/atkinson-next-normal-latin.woff2') format('woff2');
+  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 :root{
@@ -93,9 +65,9 @@
   --ara-vert:   #76AB35;
 
   /* Typo */
-  --display: 'Fraunces', Georgia, serif;
-  --body:    'Figtree', system-ui, sans-serif;
-  --serif:   'Newsreader', Georgia, serif;
+  --display: 'Atkinson Hyperlegible Next', system-ui, sans-serif;
+  --body:    'Atkinson Hyperlegible Next', system-ui, sans-serif;
+  --serif:   'Atkinson Hyperlegible Next', system-ui, sans-serif;
 
   /* Échelle */
   --h1: clamp(2.5rem, 1.4rem + 4.6vw, 4.6rem);
@@ -765,3 +737,49 @@ p,li,figcaption{text-wrap:pretty}
 @media (min-width:821px){.split.split-metier{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}
 
 @media (min-width:1000px){.feat.cinq{grid-template-columns:repeat(4,1fr)}}
+
+/* Lieux d'exercice : liste par région, détails et carte dans une fenêtre */
+.lieux-sec{padding-top:2.6rem}
+.lieux-grille{display:grid;gap:3rem;margin-bottom:3.4rem}
+.lieux-reg{font-family:var(--body);font-size:.9rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--azure-deep);margin:0 0 .4rem;padding-bottom:.7rem;border-bottom:2px solid var(--ink)}
+.lieux-cartes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));column-gap:2rem}
+@media (min-width:1000px){.lieux-cartes{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.lieu-carte{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:.25rem;padding:1.1rem .2rem 1.2rem;border-bottom:1px solid #c3ccd3;transition:color .2s}
+.lieu-carte:hover .lc-ville,.lieu-carte:focus-visible .lc-ville{color:var(--azure);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.lieu-carte:focus-visible{outline:3px solid var(--azure);outline-offset:4px;border-radius:6px}
+.lc-ville{font-family:var(--display);font-weight:700;font-size:1.15rem;color:var(--ink);line-height:1.25}
+.lc-adr{font-size:1rem;color:var(--ink);line-height:1.45}
+.lc-tel{font-weight:700;color:var(--azure-deep);font-size:1rem;margin-top:.2rem}
+.lieu-dialog{border:0;border-radius:24px;padding:0;max-width:min(820px,94vw);width:100%;box-shadow:0 24px 60px rgba(21,41,58,.25);color:var(--ink)}
+.lieu-dialog::backdrop{background:rgba(21,41,58,.55)}
+.ld-in{display:grid;gap:1.8rem;padding:clamp(1.4rem,4vw,2.4rem);align-items:center}
+@media (min-width:760px){.ld-in{grid-template-columns:1.3fr 1fr}}
+.ld-txt h2{font-size:1.6rem;margin:0 0 1rem;padding-right:2rem}
+.ld-corps p{margin:0 0 .8rem}
+.ld-clin span,.ld-clin strong{display:block}
+.ld-clin .ld-lbl{font-size:.85rem;color:var(--ink-soft)}
+.ld-clin strong{font-size:1.05rem}
+.ld-adr{color:var(--ink)}
+.ld-liens{display:flex;flex-wrap:wrap;gap:.6rem}
+.ld-liens .btn--light{border:1px solid #c3ccd3}
+.ld-mail a{color:var(--azure-deep);font-weight:600}
+.lieu-tags .tag{display:inline-block;font-size:.85rem;font-weight:600;color:var(--azure-deep);background:var(--azure-tint);padding:.25rem .7rem;border-radius:999px;margin:0 .3rem .3rem 0}
+.lieu-tags .tag-ped{color:var(--coral-deep);background:var(--coral-tint)}
+.ld-map{aspect-ratio:1/1;border-radius:50%;overflow:hidden;box-shadow:var(--shadow);max-width:280px;width:100%;margin:0 auto;background:var(--azure-tint)}
+.ld-map{position:relative}.ld-map iframe{position:absolute;width:140%;height:140%;left:-20%;top:-20%;border:0;display:block}
+.ld-mapbloc{display:flex;flex-direction:column;align-items:center;gap:.9rem}
+.ld-zoom{display:flex;gap:.6rem}
+.ld-z{width:44px;height:44px;border-radius:50%;border:1.5px solid #c3ccd3;background:#fff;color:var(--ink);font-size:1.4rem;font-weight:700;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s,border-color .2s}
+.ld-z:hover,.ld-z:focus-visible{background:var(--azure-tint);border-color:var(--azure)}
+.ld-z:focus-visible{outline:3px solid var(--azure);outline-offset:2px}
+.ld-z:disabled{opacity:.35;cursor:default}.nw{white-space:nowrap}
+.ld-fermer{position:absolute;top:.8rem;right:1rem;width:44px;height:44px;border:0;background:transparent;font-size:2rem;line-height:1;color:var(--ink);cursor:pointer;border-radius:50%}
+.ld-fermer:hover,.ld-fermer:focus-visible{background:var(--azure-tint)}
+.page-hero .hero-colibri{display:none}
+@media (min-width:1200px){
+  .page-hero .hero-colibri{display:flex;flex-direction:column;align-items:center;gap:.8rem;position:absolute;margin:0;right:210px;bottom:26px;z-index:1}
+  .hero-colibri img{width:260px;height:260px;border-radius:50%;object-fit:cover;box-shadow:var(--shadow);display:block;flex:none}
+  .hero-colibri figcaption{font-family:var(--display);font-weight:700;font-size:1.05rem;line-height:1.35;color:var(--ink);text-align:center}
+}
+.ld-zoom,.ld-z{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}.ld-z::selection{background:transparent}
+@media (min-width:1200px){.page-hero:has(.hero-colibri) .lead{max-width:min(62ch,calc(100vw - 560px))}}
