@@ -549,8 +549,8 @@ svg .plot-line.l{stroke:var(--azure)}
 
 /* ---------- Pied de page ---------- */
 .site-footer{background:var(--ink);color:#aeb9c2;padding:clamp(2.6rem,5vw,3.6rem) 0 2rem;border-top:3px solid var(--coral)}
-.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1.4fr;gap:2rem}
-@media (max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem 4rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
 @media (max-width:480px){.footer-grid{grid-template-columns:1fr}}
 .site-footer .brand{color:#fff}
 .site-footer .brand small{color:#7f8d99}
@@ -824,3 +824,13 @@ h2 + .lead{margin-top:1rem}
 }
 .hero-portrait .portrait-arch{aspect-ratio:6/5;border-radius:300px 28px 300px 28px}
 .portrait-arch img[src*="accueil-secret"]{object-position:30% 30%}
+
+/* Page Symptômes */
+.article-body .faq-item{margin-bottom:.8rem}
+.article-body .faq-item summary{font-size:1.1rem}
+.faq-item .faq-body ul{margin:.2rem 0 .8rem 1.2rem;padding:0}
+.faq-item .faq-body li{margin-bottom:.3rem}
+.faq-item .faq-body .faq-liens{font-weight:600;margin-top:.9rem}
+.faq-item .faq-body .faq-src{font-size:.85rem;color:var(--muted)}
+.faq-item .faq-body .faq-src a{color:var(--muted);font-weight:400}
+.faq-item:target{border-color:var(--azure)}
