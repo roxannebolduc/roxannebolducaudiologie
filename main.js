@@ -37,8 +37,12 @@
       history.replaceState(null, '', '#' + tab.getAttribute('data-tab'));
     });
   });
-  var hash = location.hash.replace('#', '');
-  if (hash === 'equipe' || hash === 'metier') activate(hash);
+  function parHash() {
+    var hash = location.hash.replace('#', '');
+    if (hash === 'equipe' || hash === 'metier') { activate(hash); var t = document.querySelector('.tabs'); if (t) t.scrollIntoView({block: 'start'}); }
+  }
+  parHash();
+  window.addEventListener('hashchange', parHash);
 })();
 
 /* Révélation au défilement */

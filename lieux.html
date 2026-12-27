@@ -8,7 +8,7 @@
 <meta name="description" content="Onze points de service en audiologie : Québec (Harmonie Audition et Bérubé audioprothésistes), Donnacona (Bérubé audioprothésistes), Lévis, Montmagny, Saint-Jean-Port-Joli (Clinique de l’Audition Bois & Associés), Rivière-du-Loup et Témiscouata-sur-le-Lac (Lévesque et Rioux), Plessisville et Warwick (Le Moine audioprothésistes). Prise de rendez-vous par téléphone.">
 <link rel="icon" type="image/png" href="assets/logos/favicon-rb-creme.png">
 <link rel="apple-touch-icon" href="assets/logos/apple-touch-rb-creme.png">
-<link rel="stylesheet" href="styles.css?v=20261227">
+<link rel="stylesheet" href="styles.css?v=20261228">
 </head>
 <body>
 
@@ -20,10 +20,10 @@
     <nav aria-label="Navigation principale">
       <ul class="nav-links" id="menu">
         <li><a href="index.html">Accueil</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="audiologiste.html">Audiologiste</a></li>
-        <li><a href="lieux.html" class="active">Lieux d’exercice</a></li>
-        <li><a href="blogue.html">Blogue</a></li>
+        <li class="has-sub"><a href="audiologiste.html" aria-haspopup="true">Audiologiste</a><ul class="nav-sub"><li><a href="audiologiste.html#metier">Le métier</a></li><li><a href="audiologiste.html#equipe">L’équipe</a></li></ul></li>
+        <li class="has-sub"><a href="services.html" aria-haspopup="true">Services</a><ul class="nav-sub"><li><a href="services.html#adulte">Évaluation audiologique adulte</a></li><li><a href="services.html#pediatrique">Évaluation audiologique pédiatrique</a></li><li><a href="services.html#acouphenes">Évaluation des acouphènes</a></li><li><a href="services.html#ou-consulter">Où consulter</a></li></ul></li>
+        <li class="has-sub"><a href="lieux.html" class="active" aria-haspopup="true">Lieux d’exercice</a><ul class="nav-sub"><li><a href="lieux.html#capitale-nationale">Capitale-Nationale</a></li><li><a href="lieux.html#chaudiere-appalaches">Chaudière-Appalaches</a></li><li><a href="lieux.html#bas-saint-laurent">Bas-Saint-Laurent</a></li><li><a href="lieux.html#centre-du-quebec">Centre-du-Québec</a></li></ul></li>
+        <li class="has-sub"><a href="blogue.html" aria-haspopup="true">Blogue</a><ul class="nav-sub"><li><a href="blogue-audition-cognition.html">Cognition</a></li><li><a href="blogue-evaluation-pediatrique.html">Pédiatrie</a></li><li><a href="blogue-acouphenes.html">Acouphènes</a></li><li><a href="blogue-bruit.html">Bruit</a></li></ul></li>
         <li><a href="https://oyance.com/ara" class="nav-ara" data-tip="Pour les audiologistes">ARA</a></li>
       </ul>
     </nav>
@@ -40,14 +40,14 @@
     <span class="eyebrow">Quatre régions</span>
     <h1>11 points de service</h1>
     <p class="lead">Les évaluations ont lieu principalement dans des cliniques d’audioprothésistes partenaires. Pour un rendez-vous, appelez le point de service de votre choix.</p>
-    <figure class="hero-colibri"><img src="assets/photos/colibri.jpg" alt="Un colibri en vol stationnaire, ailes déployées"><figcaption>Une audiologie indépendante et&nbsp;volante</figcaption></figure>
+    <figure class="hero-colibri"><img src="assets/photos/colibri.jpg" alt="Un colibri en vol stationnaire, ailes déployées"><figcaption>Audiologie indépendante et&nbsp;volante</figcaption></figure>
   </div>
 </section>
 
 <section class="section lieux-sec">
   <div class="wrap">
         <div class="lieux-grille">
-      <div class="lieux-reg-bloc r-cn">
+      <div class="lieux-reg-bloc r-cn" id="capitale-nationale">
         <h2 class="lieux-reg">Capitale-Nationale</h2>
         <div class="lieux-cartes">
           <button type="button" class="lieu-carte" id="quebec" data-lat="46.7641532" data-lon="-71.371306" aria-haspopup="dialog">
@@ -76,7 +76,7 @@
           </button>
         </div>
       </div>
-      <div class="lieux-reg-bloc r-ca">
+      <div class="lieux-reg-bloc r-ca" id="chaudiere-appalaches">
         <h2 class="lieux-reg">Chaudière-Appalaches</h2>
         <div class="lieux-cartes">
           <button type="button" class="lieu-carte" id="levis" data-lat="46.7734116" data-lon="-71.1978836" aria-haspopup="dialog">
@@ -99,7 +99,7 @@
           </button>
         </div>
       </div>
-      <div class="lieux-reg-bloc r-bsl">
+      <div class="lieux-reg-bloc r-bsl" id="bas-saint-laurent">
         <h2 class="lieux-reg">Bas-Saint-Laurent</h2>
         <div class="lieux-cartes">
           <button type="button" class="lieu-carte" id="riviere-du-loup" data-lat="47.8231541" data-lon="-69.5196831" aria-haspopup="dialog">
@@ -116,7 +116,7 @@
           </button>
         </div>
       </div>
-      <div class="lieux-reg-bloc r-cdq">
+      <div class="lieux-reg-bloc r-cdq" id="centre-du-quebec">
         <h2 class="lieux-reg">Centre-du-Québec</h2>
         <div class="lieux-cartes">
           <button type="button" class="lieu-carte" id="plessisville" aria-haspopup="dialog">
@@ -175,8 +175,8 @@
       <div>
         <h4>Navigation</h4>
         <ul>
-          <li><a href="services.html">Services</a></li>
           <li><a href="audiologiste.html">Audiologiste</a></li>
+          <li><a href="services.html">Services</a></li>
           <li><a href="lieux.html">Lieux d’exercice</a></li>
           <li><a href="blogue.html">Blogue</a></li>
           <li><a href="https://oyance.com/ara">ARA, le logiciel</a></li>
@@ -196,7 +196,7 @@
   </div>
 </footer>
 
-<script src="main.js"></script>
+<script src="main.js?v=20261228"></script>
 <script>
 (function(){
 const dlg=document.querySelector('.lieu-dialog'),fr=dlg.querySelector('iframe');
@@ -216,7 +216,8 @@ document.querySelectorAll('.lieu-carte').forEach(b=>b.addEventListener('click',(
 dlg.querySelector('.ld-fermer').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 dlg.addEventListener('close',()=>{fr.src='about:blank';history.replaceState(null,'',location.pathname)});
-const h=location.hash&&document.querySelector('.lieu-carte'+location.hash); if(h) ouvrir(h);
+function parHash(){const h=location.hash&&document.querySelector('.lieu-carte'+location.hash); if(h) ouvrir(h);}
+parHash(); window.addEventListener('hashchange',parHash);
 })();
 </script>
 </body>

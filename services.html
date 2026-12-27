@@ -8,7 +8,7 @@
 <meta name="description" content="Évaluation audiologique adulte, évaluation pédiatrique adaptée à chaque âge et évaluation des acouphènes. Aucune référence médicale requise. Québec, Lévis, Montmagny, Saint-Jean-Port-Joli, Rivière-du-Loup.">
 <link rel="icon" type="image/png" href="assets/logos/favicon-rb-creme.png">
 <link rel="apple-touch-icon" href="assets/logos/apple-touch-rb-creme.png">
-<link rel="stylesheet" href="styles.css?v=20261227">
+<link rel="stylesheet" href="styles.css?v=20261228">
 </head>
 <body>
 
@@ -20,10 +20,10 @@
     <nav aria-label="Navigation principale">
       <ul class="nav-links" id="menu">
         <li><a href="index.html">Accueil</a></li>
-        <li><a href="services.html" class="active">Services</a></li>
-        <li><a href="audiologiste.html">Audiologiste</a></li>
-        <li><a href="lieux.html">Lieux d’exercice</a></li>
-        <li><a href="blogue.html">Blogue</a></li>
+        <li class="has-sub"><a href="audiologiste.html" aria-haspopup="true">Audiologiste</a><ul class="nav-sub"><li><a href="audiologiste.html#metier">Le métier</a></li><li><a href="audiologiste.html#equipe">L’équipe</a></li></ul></li>
+        <li class="has-sub"><a href="services.html" class="active" aria-haspopup="true">Services</a><ul class="nav-sub"><li><a href="services.html#adulte">Évaluation audiologique adulte</a></li><li><a href="services.html#pediatrique">Évaluation audiologique pédiatrique</a></li><li><a href="services.html#acouphenes">Évaluation des acouphènes</a></li><li><a href="services.html#ou-consulter">Où consulter</a></li></ul></li>
+        <li class="has-sub"><a href="lieux.html" aria-haspopup="true">Lieux d’exercice</a><ul class="nav-sub"><li><a href="lieux.html#capitale-nationale">Capitale-Nationale</a></li><li><a href="lieux.html#chaudiere-appalaches">Chaudière-Appalaches</a></li><li><a href="lieux.html#bas-saint-laurent">Bas-Saint-Laurent</a></li><li><a href="lieux.html#centre-du-quebec">Centre-du-Québec</a></li></ul></li>
+        <li class="has-sub"><a href="blogue.html" aria-haspopup="true">Blogue</a><ul class="nav-sub"><li><a href="blogue-audition-cognition.html">Cognition</a></li><li><a href="blogue-evaluation-pediatrique.html">Pédiatrie</a></li><li><a href="blogue-acouphenes.html">Acouphènes</a></li><li><a href="blogue-bruit.html">Bruit</a></li></ul></li>
         <li><a href="https://oyance.com/ara" class="nav-ara" data-tip="Pour les audiologistes">ARA</a></li>
       </ul>
     </nav>
@@ -59,10 +59,12 @@
 
 <!-- Service 1 : Adulte -->
 <section class="section" id="adulte" style="padding-top:2.6rem">
+  <div class="wrap svc-head reveal">
+    <span class="eyebrow">01 · Adulte &amp; aîné</span>
+    <h2>Évaluation audiologique adulte</h2>
+  </div>
   <div class="wrap split">
     <div class="reveal">
-      <span class="eyebrow">01 · Adulte &amp; aîné</span>
-      <h2>Évaluation audiologique adulte</h2>
       <p class="lead">Un bilan complet de votre audition pour identifier la présence ou non d’un trouble auditif, sa nature et son degré, et comprendre l’origine de vos difficultés. Vous repartez avec un portrait clair et des pistes de solution adaptées à vos besoins.</p>
       <ul>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Otoscopie et histoire de cas détaillée</li>
@@ -73,9 +75,9 @@
       </ul>
       <p style="margin-top:1.2rem;display:flex;gap:.7rem;align-items:flex-start;background:var(--azure-tint);border:1px solid #cfe0e6;border-radius:12px;padding:.9rem 1.1rem;font-weight:600;color:var(--azure-deep)">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex:none;margin-top:2px"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
-        <span>L’évaluation adulte est offerte aux <a href="lieux.html" style="text-decoration:underline;text-underline-offset:3px">onze points de service</a>. Tarif&nbsp;: de 100&nbsp;$ à 120&nbsp;$, selon le point de service.</span>
+        <span>L’évaluation adulte est offerte aux <a href="#ou-consulter" style="text-decoration:underline;text-underline-offset:3px">onze points de service</a>. Tarif&nbsp;: de 100&nbsp;$ à 120&nbsp;$, selon le point de service.</span>
       </p>
-      <div style="margin-top:1.4rem"><a href="lieux.html" class="btn btn--coral">Prendre rendez-vous →</a></div>
+      <div style="margin-top:1.4rem"><a href="#ou-consulter" class="btn btn--coral">Prendre rendez-vous →</a></div>
     </div>
     <div class="split-media reveal">
       <div class="media-frame" style="position:relative">
@@ -88,10 +90,12 @@
 
 <!-- Service 2 : Pédiatrique -->
 <section class="section" id="pediatrique" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap svc-head reveal">
+    <span class="eyebrow">02 · Enfance</span>
+    <h2>Évaluation audiologique pédiatrique</h2>
+  </div>
   <div class="wrap split rev">
     <div class="reveal">
-      <span class="eyebrow">02 · Enfance</span>
-      <h2>Évaluation audiologique pédiatrique</h2>
       <p class="lead">Rapide, ludique, et parfois décisive pour le parcours d’un enfant. L’évaluation audiologique pédiatrique s’adapte à l’âge et au développement de chaque enfant.</p>
       <ul>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> <span><strong>0 à 9 mois&nbsp;:</strong> mesures par émissions otoacoustiques, une méthode objective qui ne demande aucune participation de l’enfant. <strong>Tarif&nbsp;: 75&nbsp;$.</strong></span></li>
@@ -101,10 +105,10 @@
       <p style="margin-top:1.2rem">À la suite de l’évaluation, l’audiologiste vous dirige vers un médecin ORL si une intervention ou une opinion médicale s’avère nécessaire. Et rappelons-le&nbsp;: <strong>aucune référence médicale n’est requise</strong> pour consulter un·e audiologiste au privé.</p>
       <p style="margin-top:1.2rem;display:flex;gap:.7rem;align-items:flex-start;background:var(--azure-tint);border:1px solid #cfe0e6;border-radius:12px;padding:.9rem 1.1rem;font-weight:600;color:var(--azure-deep)">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex:none;margin-top:2px"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
-        <span>L’évaluation pédiatrique est offerte aux points de service de <a href="lieux.html#levis" style="text-decoration:underline;text-underline-offset:3px">Lévis</a> et de <a href="lieux.html#montmagny" style="text-decoration:underline;text-underline-offset:3px">Montmagny</a>.</span>
+        <span>L’évaluation pédiatrique est offerte aux points de service de <a href="#levis" style="text-decoration:underline;text-underline-offset:3px">Lévis</a> et de <a href="#montmagny" style="text-decoration:underline;text-underline-offset:3px">Montmagny</a>.</span>
       </p>
       <p class="muted" style="font-size:.92rem">Pour comprendre pourquoi et quand évaluer, lisez notre guide&nbsp;: <a href="blogue-evaluation-pediatrique.html" style="color:var(--azure);font-weight:600">5 raisons de faire évaluer l’audition de votre enfant</a>.</p>
-      <div style="margin-top:1.4rem"><a href="lieux.html#levis" class="btn btn--coral">Prendre rendez-vous →</a></div>
+      <div style="margin-top:1.4rem"><a href="#ou-consulter" class="btn btn--coral">Prendre rendez-vous →</a></div>
     </div>
     <div class="split-media reveal">
       <div class="media-frame" style="position:relative">
@@ -117,10 +121,12 @@
 
 <!-- Service 3 : Acouphènes -->
 <section class="section" id="acouphenes">
+  <div class="wrap svc-head reveal">
+    <span class="eyebrow">03 · Acouphènes</span>
+    <h2>Évaluation des acouphènes</h2>
+  </div>
   <div class="wrap split">
     <div class="reveal">
-      <span class="eyebrow">03 · Acouphènes</span>
-      <h2>Évaluation des acouphènes</h2>
       <p class="lead">Un acouphène qui s’installe soulève beaucoup de questions. L’évaluation vise à mieux le comprendre, à en rechercher la cause, à mesurer son impact réel sur votre quotidien et à identifier des moyens concrets pour mieux le gérer ou le réduire.</p>
       <ul>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Bilan auditif complet, car l’acouphène accompagne souvent une perte auditive</li>
@@ -135,9 +141,9 @@
       <p class="muted" style="margin-top:1.2rem;font-size:.92rem">Un acouphène d’une seule oreille, pulsatile ou d’apparition soudaine mérite une attention rapide. En savoir plus&nbsp;: <a href="blogue-acouphenes.html" style="color:var(--azure);font-weight:600">D’où vient vraiment l’acouphène&nbsp;?</a></p>
       <p style="margin-top:1.2rem;display:flex;gap:.7rem;align-items:flex-start;background:var(--azure-tint);border:1px solid #cfe0e6;border-radius:12px;padding:.9rem 1.1rem;font-weight:600;color:var(--azure-deep)">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex:none;margin-top:2px"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
-        <span>L’évaluation des acouphènes est offerte à neuf des <a href="lieux.html" style="text-decoration:underline;text-underline-offset:3px">onze points de service</a>, soit partout sauf à Plessisville et à Warwick. Tarif&nbsp;: 140&nbsp;$.</span>
+        <span>L’évaluation des acouphènes est offerte dans la plupart des <a href="#ou-consulter" style="text-decoration:underline;text-underline-offset:3px">points de service</a>. Tarif&nbsp;: 140&nbsp;$.</span>
       </p>
-      <div style="margin-top:1.4rem"><a href="lieux.html" class="btn btn--coral">Prendre rendez-vous →</a></div>
+      <div style="margin-top:1.4rem"><a href="#ou-consulter" class="btn btn--coral">Prendre rendez-vous →</a></div>
     </div>
     <div class="split-media reveal">
       <div class="media-frame" style="position:relative">
@@ -149,29 +155,120 @@
 </section>
 
 <!-- Où consulter -->
-<section class="section dark">
+<section class="section dark lieux-sec" id="ou-consulter">
   <div class="wrap">
-    <div class="center reveal" style="max-width:680px;margin:0 auto 2.4rem">
+    <div class="reveal" style="max-width:760px;margin:0 0 2.4rem">
       <span class="eyebrow">Où consulter</span>
       <h2>11 points de service</h2>
-      <p class="lead">Les évaluations ont lieu principalement dans des cliniques d’audioprothésistes partenaires. Les rendez-vous se prennent directement au point de service de votre choix.</p>
+      <p class="lead">Les évaluations ont lieu principalement dans des cliniques d’audioprothésistes partenaires. Pour un rendez-vous, appelez le point de service de votre choix.</p>
     </div>
-    <div class="feat cinq">
-      <div class="fcard reveal"><h3>Québec · Cap-Rouge</h3><p>Harmonie Audition<br>790, route Jean-Gauvin, local 230<br><a href="tel:+14184761455" style="color:#f0a58e;font-weight:600">(418) 476-1455</a></p></div>
-      <div class="fcard reveal"><h3>Québec · Saint-Sacrement</h3><p>Bérubé audioprothésistes<br>1000, chemin Sainte-Foy, bureau 201<br><a href="tel:+14186881430" style="color:#f0a58e;font-weight:600">(418) 688-1430</a></p></div>
-      <div class="fcard reveal"><h3>Québec · QG Sainte-Foy</h3><p>Bérubé audioprothésistes<br>990, route de l’Église, local 406<br><a href="tel:+14186864000" style="color:#f0a58e;font-weight:600">(418) 686-4000</a></p></div>
-      <div class="fcard reveal"><h3>Donnacona</h3><p>Bérubé audioprothésistes<br>200, rue Commerciale, bureau 202<br><a href="tel:+14182853939" style="color:#f0a58e;font-weight:600">(418) 285-3939</a></p></div>
-      <div class="fcard reveal"><h3>Lévis</h3><p>Clinique de l’Audition Bois &amp; Associés<br>5500, boul. Guillaume-Couture, bureau 111<br><a href="tel:+14188373626" style="color:#f0a58e;font-weight:600">(418) 837-3626</a></p></div>
-      <div class="fcard reveal"><h3>Montmagny</h3><p>Clinique de l’Audition Bois &amp; Associés<br>83, boul. Taché Ouest<br><a href="tel:+14182487077" style="color:#f0a58e;font-weight:600">(418) 248-7077</a></p></div>
-      <div class="fcard reveal"><h3>Saint-Jean-Port-Joli</h3><p>Clinique de l’Audition Bois &amp; Associés<br>442, route de l’Église, bureau 9<br><a href="tel:+13674400202" style="color:#f0a58e;font-weight:600">(367) 440-0202</a></p></div>
-      <div class="fcard reveal"><h3>Rivière-du-Loup</h3><p>Lévesque et Rioux, Audioprothésistes<br>200, rue Témiscouata, suite 210<br><a href="tel:+14188622907" style="color:#f0a58e;font-weight:600">(418) 862-2907</a></p></div>
-      <div class="fcard reveal"><h3>Témiscouata-sur-le-Lac</h3><p>Lévesque et Rioux, Audioprothésistes<br>800 A, rue Commerciale Nord<br><a href="tel:+14188622907" style="color:#f0a58e;font-weight:600">(418) 862-2907</a></p></div>
-      <div class="fcard reveal"><h3>Plessisville</h3><p>Le Moine audioprothésistes<br>1031, avenue Saint-Louis<br><a href="tel:+18193589056" style="color:#f0a58e;font-weight:600">(819) 358-9056</a></p></div>
-      <div class="fcard reveal"><h3>Warwick</h3><p>Le Moine audioprothésistes<br>75-B, rue de l’Hôtel-de-Ville<br><a href="tel:+18193589056" style="color:#f0a58e;font-weight:600">(819) 358-9056</a></p></div>
+    <div class="lieux-grille">
+      <div class="lieux-reg-bloc r-cn">
+        <h2 class="lieux-reg">Capitale-Nationale</h2>
+        <div class="lieux-cartes">
+          <button type="button" class="lieu-carte" id="quebec" data-lat="46.7641532" data-lon="-71.371306" aria-haspopup="dialog">
+            <span class="lc-ville">Québec · Cap-Rouge</span>
+            <span class="lc-adr">790, route Jean-Gauvin, local 230</span>
+            <span class="lc-tel">(418) 476-1455</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Harmonie Audition</strong><span>Myriam Brunel, audioprothésiste</span></p><p class="ld-adr">790, route Jean-Gauvin, local 230,<br><span class="nw">Québec (Québec) G1X 0B6</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span> <span class="tag">Acouphènes</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+14184761455">(418) 476-1455</a> <a class="btn btn--light" href="https://www.google.com/maps/place/Roxanne+Bolduc,+Audiologiste/@46.7641708,-71.3735511,17z/data=!3m2!4b1!5s0x4cb89a0b58721b57:0x585a253e0d61833d!4m6!3m5!1s0x4cb89bbed166c5b7:0x6e0b82793614b584!8m2!3d46.7641708!4d-71.3709762!16s%2Fg%2F11zcnc2cs8?hl=fr" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+          <button type="button" class="lieu-carte" id="quebec-chemin-sainte-foy" data-lat="46.7995178" data-lon="-71.2442318" aria-haspopup="dialog">
+            <span class="lc-ville">Québec · Saint-Sacrement</span>
+            <span class="lc-adr">1000, chemin Sainte-Foy, bureau 201</span>
+            <span class="lc-tel">(418) 688-1430</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Bérubé audioprothésistes</strong></p><p class="ld-adr">1000, chemin Sainte-Foy, bureau 201,<br><span class="nw">Québec (Québec) G1S 2L6</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span> <span class="tag">Acouphènes</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+14186881430">(418) 688-1430</a> <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&query=1000%20chemin%20Sainte-Foy%2C%20bureau%20201%2C%20Qu%C3%A9bec%2C%20QC%20G1S%202L6" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+          <button type="button" class="lieu-carte" id="quebec-qg-sainte-foy" data-lat="46.7724139" data-lon="-71.2975258" aria-haspopup="dialog">
+            <span class="lc-ville">Québec · QG Sainte-Foy</span>
+            <span class="lc-adr">990, route de l’Église, local 406</span>
+            <span class="lc-tel">(418) 686-4000</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Bérubé audioprothésistes</strong></p><p class="ld-adr">990, route de l’Église, local 406,<br><span class="nw">Québec (Québec) G1V 3V5</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span> <span class="tag">Acouphènes</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+14186864000">(418) 686-4000</a> <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&query=990%20route%20de%20l%27%C3%89glise%2C%20Qu%C3%A9bec%2C%20QC%20G1V%203V5" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+          <button type="button" class="lieu-carte" id="donnacona" data-lat="46.6848852" data-lon="-71.7247399" aria-haspopup="dialog">
+            <span class="lc-ville">Donnacona</span>
+            <span class="lc-adr">200, rue Commerciale, bureau 202</span>
+            <span class="lc-tel">(418) 285-3939</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Bérubé audioprothésistes</strong></p><p class="ld-adr">200, rue Commerciale, bureau 202,<br><span class="nw">Donnacona (Québec) G3M 1W1</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span> <span class="tag">Acouphènes</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+14182853939">(418) 285-3939</a> <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&query=200%20rue%20Commerciale%2C%20Donnacona%2C%20QC%20G3M%201W1" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+        </div>
+      </div>
+      <div class="lieux-reg-bloc r-ca">
+        <h2 class="lieux-reg">Chaudière-Appalaches</h2>
+        <div class="lieux-cartes">
+          <button type="button" class="lieu-carte" id="levis" data-lat="46.7734116" data-lon="-71.1978836" aria-haspopup="dialog">
+            <span class="lc-ville">Lévis</span>
+            <span class="lc-adr">5500, boul. Guillaume-Couture, bureau 111</span>
+            <span class="lc-tel">(418) 837-3626</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Clinique de l’Audition Bois &amp; Associés</strong><span>audioprothésistes</span></p><p class="ld-adr">5500, boul. Guillaume-Couture, bureau 111,<br><span class="nw">Lévis (Québec) G6V 4Z2</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span> <span class="tag">Acouphènes</span> <span class="tag tag-ped">Évaluation pédiatrique</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+14188373626">(418) 837-3626</a> <a class="btn btn--light" href="https://www.google.com/maps/place/Roxanne+Bolduc,+Audiologiste/@46.7940939,-71.1806939,17z/data=!3m2!4b1!5s0x4cb895ac7e562d83:0xf13b296ca2fba333!4m6!3m5!1s0x4cb895e94921b075:0xd82c3b3051f6b3ae!8m2!3d46.7940939!4d-71.178119!16s%2Fg%2F11nqxp1ts_?hl=fr" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+          <button type="button" class="lieu-carte" id="montmagny" data-lat="46.9799546" data-lon="-70.5686911" aria-haspopup="dialog">
+            <span class="lc-ville">Montmagny</span>
+            <span class="lc-adr">83, boul. Taché Ouest</span>
+            <span class="lc-tel">(418) 248-7077</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Clinique de l’Audition Bois &amp; Associés</strong><span>audioprothésistes</span></p><p class="ld-adr">83, boul. Taché Ouest,<br><span class="nw">Montmagny (Québec) G5V 3A6</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span> <span class="tag">Acouphènes</span> <span class="tag tag-ped">Évaluation pédiatrique</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+14182487077">(418) 248-7077</a> <a class="btn btn--light" href="https://www.google.com/maps/place/Roxanne+Bolduc,+Audiologiste/@46.9804419,-70.5712318,17z/data=!3m1!4b1!4m6!3m5!1s0x4cb8d5a6f6382def:0x6280b9f6edc140c3!8m2!3d46.9804419!4d-70.5686569!16s%2Fg%2F11nqxp0kw9?hl=fr" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+          <button type="button" class="lieu-carte" id="st-jean-port-joli" data-lat="47.2064262" data-lon="-70.2588938" aria-haspopup="dialog">
+            <span class="lc-ville">Saint-Jean-Port-Joli</span>
+            <span class="lc-adr">442, route de l’Église, bureau 9</span>
+            <span class="lc-tel">(367) 440-0202</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Clinique de l’Audition Bois &amp; Associés</strong><span>audioprothésistes</span></p><p class="ld-adr">442, route de l’Église, bureau 9,<br><span class="nw">Saint-Jean-Port-Joli (Québec) G0R 3G0</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span> <span class="tag">Acouphènes</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+13674400202">(367) 440-0202</a> <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&amp;query=442+route+de+l%27%C3%89glise+bureau+9+Saint-Jean-Port-Joli+QC+G0R+3G0" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+        </div>
+      </div>
+      <div class="lieux-reg-bloc r-bsl">
+        <h2 class="lieux-reg">Bas-Saint-Laurent</h2>
+        <div class="lieux-cartes">
+          <button type="button" class="lieu-carte" id="riviere-du-loup" data-lat="47.8231541" data-lon="-69.5196831" aria-haspopup="dialog">
+            <span class="lc-ville">Rivière-du-Loup</span>
+            <span class="lc-adr">200, rue Témiscouata, suite 210</span>
+            <span class="lc-tel">(418) 862-2907</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Lévesque et Rioux</strong><span>audioprothésistes</span></p><p class="ld-adr">200, rue Témiscouata, suite 210,<br><span class="nw">Rivière-du-Loup (Québec)</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span> <span class="tag">Acouphènes</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+14188622907">(418) 862-2907</a> <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&amp;query=200+rue+T%C3%A9miscouata+suite+210+Rivi%C3%A8re-du-Loup+QC" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+          <button type="button" class="lieu-carte" id="temiscouata" aria-haspopup="dialog">
+            <span class="lc-ville">Témiscouata-sur-le-Lac</span>
+            <span class="lc-adr">800 A, rue Commerciale Nord</span>
+            <span class="lc-tel">(418) 862-2907</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Lévesque et Rioux</strong><span>audioprothésistes</span></p><p class="ld-adr">800 A, rue Commerciale Nord,<br><span class="nw">Témiscouata-sur-le-Lac (Québec) G0L 1E0</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span> <span class="tag">Acouphènes</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+14188622907">(418) 862-2907</a> <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&amp;query=800+A+rue+Commerciale+Nord%2C+T%C3%A9miscouata-sur-le-Lac%2C+QC+G0L+1E0" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+        </div>
+      </div>
+      <div class="lieux-reg-bloc r-cdq">
+        <h2 class="lieux-reg">Centre-du-Québec</h2>
+        <div class="lieux-cartes">
+          <button type="button" class="lieu-carte" id="plessisville" aria-haspopup="dialog">
+            <span class="lc-ville">Plessisville</span>
+            <span class="lc-adr">1031, avenue Saint-Louis</span>
+            <span class="lc-tel">(819) 358-9056</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Le Moine audioprothésistes</strong></p><p class="ld-adr">1031, avenue Saint-Louis,<br><span class="nw">Plessisville (Québec) G6L 2M4</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+18193589056">(819) 358-9056</a> <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&amp;query=1031+avenue+Saint-Louis%2C+Plessisville%2C+QC+G6L+2M4" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+          <button type="button" class="lieu-carte" id="warwick" aria-haspopup="dialog">
+            <span class="lc-ville">Warwick</span>
+            <span class="lc-adr">75-B, rue de l’Hôtel-de-Ville</span>
+            <span class="lc-tel">(819) 358-9056</span>
+            <template class="lc-det"><p class="ld-clin"><span class="ld-lbl">Dans les locaux de</span><strong>Le Moine audioprothésistes</strong></p><p class="ld-adr">75-B, rue de l’Hôtel-de-Ville,<br><span class="nw">Warwick (Québec) J0A 1M0</span></p><p class="lieu-tags"><span class="tag">Évaluation adulte</span></p><p class="ld-liens"><a class="btn btn--coral" href="tel:+18193589056">(819) 358-9056</a> <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&amp;query=75-B+rue+de+l%27H%C3%B4tel-de-Ville%2C+Warwick%2C+QC+J0A+1M0" target="_blank" rel="noopener">Itinéraire ↗</a></p><p class="ld-mail"><a href="mailto:rbolduc@rbaudiologie.com">rbolduc@rbaudiologie.com</a></p></template>
+          </button>
+        </div>
+      </div>
     </div>
-    <div class="center" style="margin-top:2.2rem"><a href="lieux.html" class="btn btn--light">Adresses complètes et itinéraires →</a></div>
   </div>
 </section>
+
+<dialog class="lieu-dialog" aria-labelledby="ld-titre">
+  <div class="ld-in">
+    <div class="ld-txt">
+      <h2 id="ld-titre"></h2>
+      <div class="ld-corps"></div>
+    </div>
+    <div class="ld-mapbloc">
+      <div class="ld-map"><iframe title="Carte Google du point de service" loading="lazy"></iframe></div>
+      <div class="ld-zoom" role="group" aria-label="Zoom de la carte">
+        <button type="button" class="ld-z" data-z="-1" aria-label="Zoom arrière">−</button>
+        <button type="button" class="ld-z" data-z="1" aria-label="Zoom avant">+</button>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="ld-fermer" aria-label="Fermer">×</button>
+</dialog>
 
 <!-- CTA -->
 <section class="section">
@@ -179,8 +276,8 @@
     <div class="cta-band reveal">
       <svg class="cta-wave" viewBox="0 0 1200 200" preserveAspectRatio="none"><path d="M0 120 Q150 40 300 100 T600 90 T900 110 T1200 80" stroke="#d5583c" stroke-width="3" fill="none"/><path d="M0 150 Q150 90 300 140 T600 130 T900 150 T1200 120" stroke="#6ea3c4" stroke-width="3" fill="none"/></svg>
       <h2>Une question sur le bon service pour vous&nbsp;?</h2>
-      <p>Appelez le point de service le plus proche&nbsp;: on vous orientera vers l’évaluation la plus adaptée.</p>
-      <div class="btns"><a href="lieux.html" class="btn btn--coral">Prendre rendez-vous</a><a href="audiologiste.html" class="btn btn--outline-light">En savoir plus sur l’audiologiste</a></div>
+      <p>Écrivez à <a href="mailto:rbolduc@rbaudiologie.com" style="color:#fff;text-decoration:underline;text-underline-offset:3px">rbolduc@rbaudiologie.com</a>&nbsp;: vous recevrez une réponse pour vous orienter vers l’évaluation la plus adaptée.</p>
+      <div class="btns"><a href="mailto:rbolduc@rbaudiologie.com" class="btn btn--coral">Écrire un courriel</a><a href="audiologiste.html" class="btn btn--outline-light">En savoir plus sur l’audiologiste</a></div>
     </div>
   </div>
 </section>
@@ -198,8 +295,8 @@
       <div>
         <h4>Navigation</h4>
         <ul>
-          <li><a href="services.html">Services</a></li>
           <li><a href="audiologiste.html">Audiologiste</a></li>
+          <li><a href="services.html">Services</a></li>
           <li><a href="lieux.html">Lieux d’exercice</a></li>
           <li><a href="blogue.html">Blogue</a></li>
           <li><a href="https://oyance.com/ara">ARA, le logiciel</a></li>
@@ -219,6 +316,29 @@
   </div>
 </footer>
 
-<script src="main.js"></script>
+<script src="main.js?v=20261228"></script>
+<script>
+(function(){
+const dlg=document.querySelector('.lieu-dialog'),fr=dlg.querySelector('iframe');
+let adr='',z=15;
+function carte(){fr.src='https://maps.google.com/maps?q='+encodeURIComponent(adr)+'&z='+z+'&hl=fr&output=embed';
+  dlg.querySelector('[data-z="-1"]').disabled=z<=8; dlg.querySelector('[data-z="1"]').disabled=z>=20;}
+dlg.querySelectorAll('.ld-z').forEach(b=>b.addEventListener('mousedown',e=>e.preventDefault()));
+dlg.querySelectorAll('.ld-z').forEach(b=>b.addEventListener('click',()=>{z=Math.max(8,Math.min(20,z+ +b.dataset.z));carte();}));
+function ouvrir(btn){
+  dlg.querySelector('#ld-titre').textContent=btn.querySelector('.lc-ville').textContent;
+  dlg.querySelector('.ld-corps').innerHTML=btn.querySelector('template').innerHTML;
+  adr=btn.querySelector('template').content.querySelector('.ld-adr').textContent.replace(/\s+/g,' ');
+  z=15; carte();
+  dlg.showModal(); history.replaceState(null,'','#'+btn.id);
+}
+document.querySelectorAll('.lieu-carte').forEach(b=>b.addEventListener('click',()=>ouvrir(b)));
+dlg.querySelector('.ld-fermer').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{fr.src='about:blank';history.replaceState(null,'',location.pathname)});
+function parHash(){const h=location.hash&&document.querySelector('.lieu-carte'+location.hash); if(h) ouvrir(h);}
+parHash(); window.addEventListener('hashchange',parHash);
+})();
+</script>
 </body>
 </html>
